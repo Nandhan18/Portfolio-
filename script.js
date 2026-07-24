@@ -325,7 +325,7 @@ const caseStudies = {
       <div class="section-label">Problem</div>
       <p style="margin-bottom:16px;color:var(--text-secondary)">Traditional campus attendance systems are prone to proxy attendance, lack real-time verification, and generate unreliable reporting for administrators.</p>
       <div class="section-label">Solution Architecture</div>
-      <p style="margin-bottom:16px;color:var(--text-secondary)">A Django REST Framework backend with MongoDB stores verified attendance records using a dual-factor approach: geofencing (GPS boundary checks) + camera authentication, secured with JWT tokens and RBAC.</p>
+      <p style="margin-bottom:16px;color:var(--text-secondary)">CAMPUS AI is a smart attendance management system that automates student attendance using GPS geofencing and live camera verification. Built with TanStack Start, React 19, TypeScript, Tailwind CSS, shadcn/ui, Supabase, and PostgreSQL, it provides secure role-based access for Students, Teachers, and Admins through JWT authentication and Row-Level Security (RLS). The platform supports attendance tracking, session management, leave and correction requests, announcements, real-time notifications, Google OAuth, OTP login, password recovery, audit logging, and CSV/PDF reporting, delivering a secure, transparent, and scalable solution for campus attendance management..</p>
       <div class="section-label">Key Features</div>
       <ul style="color:var(--text-secondary);font-size:14px;line-height:2;list-style:none">
         <li>✅ Geofencing ensures students are physically on campus</li>
