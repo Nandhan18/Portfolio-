@@ -10,8 +10,8 @@ const CONFIG = {
   linkedin:           "https://www.linkedin.com/in/veluguathrinandhan/",
   whatsapp:           "https://wa.me/917729860526",
   phone:              "7729860526",
-  resumeViewLink:     "",        // Google Drive or PDF viewer URL
-  resumeDownloadLink: "",        // Direct PDF download URL
+  resumeViewLink:     "https://drive.google.com/file/d/1XXiYBCgR8ItCCOWxFAvBJxT1p5rtmar2/view?usp=drivesdk",        // Google Drive or PDF viewer URL
+  resumeDownloadLink: "https://drive.google.com/file/d/1XXiYBCgR8ItCCOWxFAvBJxT1p5rtmar2/view?usp=drivesdk",        // Direct PDF download URL
   calendlyLink:       "",        // e.g. https://calendly.com/yourhandle
 };
 
@@ -186,7 +186,7 @@ const cmdItems = [
   { icon: '🛠️', text: 'Services',       section: 'Section', href: '#services' },
   { icon: '🐙', text: 'GitHub',         section: 'Social',   href: CONFIG.github },
   { icon: '✉️', text: 'Contact',        section: 'Section', href: '#contact' },
-  { icon: '📄', text: 'View Resume',    section: 'Action',  href: '#' },
+  { icon: '📄', text: 'View Resume',    section: 'Action',  href: 'https://drive.google.com/file/d/1XXiYBCgR8ItCCOWxFAvBJxT1p5rtmar2/view?usp=drivesdk' },
   { icon: '🤖', text: 'AI Career Assistant', section: 'Project', href: '#projects' },
   { icon: '🏫', text: 'Smart Campus AI',     section: 'Project', href: '#projects' },
 ];
